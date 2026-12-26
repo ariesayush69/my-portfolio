@@ -1,6 +1,6 @@
 # 🙋 Introduction
 
-Hi! I'm **Ayush Kumar**, a first-year B.Tech student specialising in **Computer Science (AI & ML)**, based in **Mars**.
+Hi! I'm **Ayush Kumar**, a first-year B.Tech student specialising in **Computer Science (AI & ML)**, based in **Lucknow, India**.
 
 I enjoy turning ideas into working products — from peer-to-peer book sharing to tools that audit websites. I learn best by building, shipping, and getting real feedback.
 
