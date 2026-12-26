@@ -20,3 +20,6 @@ Welcome to my developer portfolio repository — created as part of **Challenge 
 - **GitHub:** [github.com/ariesayush69](https://github.com/ariesayush69)
 - **LinkedIn:** [linkedin.com/in/ayush-kumar-cs-aiml](https://www.linkedin.com/in/ayush-kumar-cs-aiml/)
 - **Portfolio:** [ayush-kumar-cs.netlify.app](https://ayush-kumar-cs.netlify.app/)
+
+---
+⭐ *Built with Git & GitHub — every section above was added in its own commit.*
